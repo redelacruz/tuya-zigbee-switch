@@ -41,6 +41,6 @@ Support new devices: [contribute/porting.md](/docs/contribute/porting.md)
 
 | 🚧 | 📦 | 💡 | ⚡️ | 📲 |  🏭  | Zb&nbsp;Manufacturer <br> Zb&nbsp;Model | Name <br> Z2M&nbsp;page&nbsp;🔗 | Store | Threads | Status |
 | -- | -- | -- | -- | -- | :--: | :-------------------------------------- | :------------------------------ | ----: | ------: | :----- |
-| 🟧 | ✔️ | 🇸 | 🔌 | ➿ | **TL** | `_TZ3000_sulfqjke` <br> `TS0012` | [Smatrul latching 2-gang touch switch](https://www.zigbee2mqtt.io/devices/TS0012.html) |   |   | Untested pinout derived from 3-gang variant (_TZ3000_2evinyuk) | 
+| 🟧 | ✔️ | 🇸 | 🔌 | 🛜 | **TL** | `_TZ3000_sulfqjke` <br> `TS0012` | [Smatrul latching 2-gang touch switch](https://www.zigbee2mqtt.io/devices/TS0012.html) |   |   | Untested pinout derived from 3-gang variant (_TZ3000_2evinyuk) | 
 
 Data from [`device_db.yaml`](/device_db.yaml)
