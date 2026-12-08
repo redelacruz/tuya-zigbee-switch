@@ -6443,3 +6443,30 @@ SWITCH_ZEMISMART_TS0601_6GANG:
   info: Needs pinout. Secondary MCU. 6-gang!
   threads: https://github.com/romasku/tuya-zigbee-switch/issues/209
   store: https://www.zemismart.com/products/tb26-6
+SWITCH_SMATRUL_TOUCH_LATCHING_TS0012:
+  human_name: Smatrul latching 2-gang touch switch
+  category: switch
+  power: mains
+  neutral: without
+  output: relay_latching
+  device_type: end_device
+  stock_model_name: TS0012
+  stock_manufacturer_name: _TZ3000_sulfqjke
+  stock_converter_manufacturer: Tuya
+  stock_converter_model: TS0012
+  override_z2m_device: null
+  tuya_module: ZTU
+  mcu_family: Telink
+  mcu: TLSR8258
+  config_str: sulfqjke;TS0012-SM;LD4i;SD2u;RB6C0;IC1;SB5u;RC4D7;IA1;M;
+  alt_config_str: null
+  old_manufacturer_names: null
+  old_zb_models: null
+  stock_manufacturer_id: null 
+  stock_image_type: null
+  firmware_image_type: 43647
+  build: yes
+  status: in_progress
+  info: Untested pinout derived from 3-gang variant (_TZ3000_2evinyuk)
+  threads: null
+  store: null
